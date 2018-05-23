@@ -1,7 +1,6 @@
 
 <html>
 <body>
-<h2>Database Schema</h2>
 <b>1. Holiday Table</b>
 <table>
   <tr>
