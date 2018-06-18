@@ -5,9 +5,9 @@ We will add one screen to create Academic Year.
 ### Academic Year Post JSON
 * {
 	"name": "2018-2019",
-	"startDate": "19 / 06 / 2018",
-	"endDate": "24 / 04 / 2019",
-	“weekendType”: “”,
+	"startDate": "2018-06-19",
+	"endDate": "2019-04-24",
+	“weekendType”: “EverySaturdayEverySunday”,
 	“isCurrent”: true
 }
 
@@ -15,10 +15,10 @@ We will add one screen to create Academic Year.
 * [{
 	“Id”: 1,
 	"name": "2018-2019",
-	"startDate": "19 / 06 / 2018",
-	"endDate": "24 / 04 / 2019",
-	"staurdayClosed": true,
-	"alternateSaturdayClosed": false
+	"startDate": "2018-06-19",
+	"endDate": "2019-04-24",
+        “weekendType”: “EverySaturdayEverySunday”,
+	“isCurrent”: true
 }]
 
 ## Attendance Report POST API
