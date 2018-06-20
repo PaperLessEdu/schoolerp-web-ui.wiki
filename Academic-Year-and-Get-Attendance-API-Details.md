@@ -11,6 +11,15 @@ We will add one screen to create Academic Year.
 	“isCurrent”: true
 }
 
+`curl -X POST \
+  http://localhost:9090/academicyear \
+  -H 'Cache-Control: no-cache' \
+  -H 'Content-Type: application/json' \
+  -H 'Postman-Token: f77172e9-1774-4aef-b6c9-65bcce3fea74' \
+  -d '
+	{ "name": "2018-2019", "startDate": "2018-06-19", "endDate": "2019-04-24", "weekendType": "EverySaturdayEverySunday", "current": "true" }
+'`
+
 ### Get All Academic Years JSON Response
 * [{
 	“Id”: 1,
