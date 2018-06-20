@@ -59,3 +59,24 @@ We will add one screen to create Academic Year.
 }
 
 
+
+***
+	curl -X POST \
+  http://localhost:9090/attendance/report \
+  -H 'Cache-Control: no-cache' \
+  -H 'Content-Type: application/json' \
+  -H 'Postman-Token: 60723bbb-65b8-4790-a6af-5b4b50fd396a' \
+  -d '{ "division_id": 6 ,"standard_id": 1 }'
+  
+  
+  #response 
+  [
+    {
+        "student_id": 13,
+        "absentDays": 2
+    },
+    {
+        "student_id": 14,
+        "absentDays": 1
+    }
+]
