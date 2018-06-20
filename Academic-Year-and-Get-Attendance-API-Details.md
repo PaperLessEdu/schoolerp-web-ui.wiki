@@ -29,7 +29,11 @@ We will add one screen to create Academic Year.
         “weekendType”: “EverySaturdayEverySunday”,
 	“isCurrent”: true
 }]
-
+`curl -X GET \
+  http://localhost:9090/academicyear \
+  -H 'Cache-Control: no-cache' \
+  -H 'Content-Type: application/json' \
+  -H 'Postman-Token: 93d80edd-c143-4d08-af06-2516b0bdd259'`
 ## Attendance Report POST API
 ### Request Body:
 * {
