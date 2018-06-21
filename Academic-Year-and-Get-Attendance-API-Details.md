@@ -44,18 +44,24 @@ We will add one screen to create Academic Year.
 * Response Body:
 {
 	"attendance": [{
-			"student_id": 1,
-			"absentDays": 3
-		},
-		{
-			"student_id": 2,
-			"absentDays": 5
-		},
-		{
-			"student_id": 3,
-			"absentDays": 1
-		}
-	]
+		"student_id": 1,
+		"absentDays": 3,
+		"firstName": "abc",
+		"middleName": "abc",
+		"lastName": "abc"
+	}, {
+		"student_id": 2,
+		"absentDays": 5,
+		"firstName": "abc",
+		"middleName": "abc",
+		"lastName": "abc"
+	}, {
+		"student_id": 3,
+		"absentDays": 1,
+		"firstName": "abc",
+		"middleName": "abc",
+		"lastName": "abc"
+	}]
 }
 
 
