@@ -17,10 +17,10 @@ If month is 01 then send January month attendance details for selected StandardI
 }
 
 **Month Map**
-Jan: 01
-Feb: 02
-Mar: 03
-Apr: 04
+* Jan: 01
+* Feb: 02
+* Mar: 03
+* Apr: 04
 
 **Response:**
 {
