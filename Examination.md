@@ -11,6 +11,8 @@ Request body:
       "standardId": 1 (Foreign key of standard table)
 }
 
+***
+
 2. Schedule Exam
 Table Name: exam_timetable
 Method: POST</br>
@@ -26,7 +28,6 @@ Request body:
       "startTime": "2.30PM",
       "endTime": "3.30PM",
       "outOfMarks": 100,
-      "passingMarks": 35
-
+      "passingMarks": 35,
       "standardId": 1 (Foreign key of standard table)
 }
