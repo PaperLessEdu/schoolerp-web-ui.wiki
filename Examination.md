@@ -1,33 +1,86 @@
 **Examination Module**
-1. Create exam 
-Table Name: exam_master
-Method: POST</br>
-URL: http://18.221.99.177:8080/exam
-Request body:
+1. Create exam
 
-{
-      "exam_master_id": 1, (Primary key: this will not be part of request payload)
-      "name": "",
-      "standardId": 1 (Foreign key of standard table)
-}
+Table Name: **exam_master**
+
+Method: POST</br>
+<html>
+<body>
+<table>
+  <tr>
+    <th>Field</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td>exam_master_id</td>
+    <td>Primary key</td>
+  </tr>
+  <tr>
+    <td>standardId</td>
+    <td>Foreign key of standard table</td>
+  </tr>
+  <tr>
+    <td>name</td>
+    <td></td>
+  </tr>
+</table>
+</body>
+</html>
 
 ***
 
 2. Schedule Exam
-Table Name: exam_timetable
-Method: POST</br>
-URL: http://18.221.99.177:8080/exam/schedule
-Request body:
 
-{
-      "exam_timetable_id": 1, (Primary key: this will not be part of request payload)
-      "subjectId": 1, //(Foreign key of subject table)
-      "exam_master_id", //(Foreign key of exam_master table)
-      "examType": "Oral", //(Possible value: Theory, Oral, Practical)
-      "date": "2/2/2018",
-      "startTime": "2.30PM",
-      "endTime": "3.30PM",
-      "outOfMarks": 100,
-      "passingMarks": 35,
-      "standardId": 1 (Foreign key of standard table)
-}
+Table Name: **exam_timetable**
+
+Method: POST
+
+<html>
+<body>
+<table>
+  <tr>
+    <th>Field</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td>exam_timetable_id</td>
+    <td>Primary key</td>
+  </tr>
+  <tr>
+    <td>exam_master_id</td>
+    <td>Foreign key of exam_master table</td>
+  <tr>
+    <td>subjectId</td>
+    <td>Foreign key of standard table</td>
+  </tr>
+  <tr>
+    <td>standardId</td>
+    <td>Foreign key of standard table</td>
+  </tr>
+  <tr>
+    <td>examType</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>date</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>startTime</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>endTime</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>outOfMarks</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>passingMarks</td>
+    <td></td>
+  </tr>
+</table>
+</body>
+</html>
