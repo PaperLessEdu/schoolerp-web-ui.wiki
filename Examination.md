@@ -84,3 +84,42 @@ Method: POST
 </table>
 </body>
 </html>
+
+***
+
+2. Exam Result
+
+Table Name: **exam_result**
+
+Method: POST
+
+<html>
+<body>
+<table>
+  <tr>
+    <th>Field</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td>exam_result_id</td>
+    <td>Primary key</td>
+  </tr>
+  <tr>
+    <td>standardId</td>
+    <td>Foreign key of standard table</td>
+  </tr>
+  <tr>
+    <td>exam_master_id</td>
+    <td>Foreign key of exam_master table</td>
+  <tr>
+  <tr>
+    <td>exam_timetable_id </td>
+    <td>Foreign key of exam_timetable_id</td>
+  </tr>
+  <tr>
+    <td>score</td>
+    <td></td>
+  </tr>
+</table>
+</body>
+</html>
