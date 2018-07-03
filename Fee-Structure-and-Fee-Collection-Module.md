@@ -19,7 +19,7 @@ Table Name: fee_master
   </tr>
   <tr>
     <td>totalFee</td>
-    <td></td>
+    <td>Total fee for that Standard</td>
   </tr>
 </table>
 </body>
@@ -48,7 +48,7 @@ Table Name: fee_installments
   </tr>
   <tr>
     <td>amount</td>
-    <td></td>
+    <td>Amount of the installments</td>
   </tr>
   <tr>
     <td>payableDate</td>
@@ -83,7 +83,7 @@ Table Name: fee_collection
   </tr>
   <tr>
     <td>collectionDate</td>
-    <td></td>
+    <td>Date on which Fee has collected</td>
   </tr>
   <tr>
     <td>collectionType</td>
