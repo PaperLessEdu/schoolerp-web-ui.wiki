@@ -16,6 +16,10 @@ Method: POST</br>
     <td>Primary key</td>
   </tr>
   <tr>
+    <td>academicYearId</td>
+    <td>Foreign key of academic year table</td>
+  </tr>
+  <tr>
     <td>standardId</td>
     <td>Foreign key of standard table</td>
   </tr>
