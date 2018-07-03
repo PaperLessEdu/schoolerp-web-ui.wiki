@@ -26,7 +26,8 @@ Table Name: fee_master
 </html>
 
 ### Fee Installments
-Table Name: fee_installments
+
+Table Name: fee_installment
 <html>
 <body>
 <table>
@@ -35,7 +36,7 @@ Table Name: fee_installments
     <th>Description</th>
   </tr>
   <tr>
-    <td>fee_installments_id</td>
+    <td>fee_installment_id</td>
     <td>Primary key</td>
   </tr>
   <tr>
@@ -52,6 +53,35 @@ Table Name: fee_installments
   </tr>
   <tr>
     <td>payableDate</td>
+    <td></td>
+  </tr>
+</table>
+</body>
+</html>
+
+### Fee Installments Breakdown
+Table Name: fee_installments_breakdown
+<html>
+<body>
+<table>
+  <tr>
+    <th>Field</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td>fee_installment_breakdown_id</td>
+    <td>Primary key</td>
+  </tr>
+  <tr>
+    <td>fee_installment_id</td>
+    <td>Foreign key of Fee Installment table</td>
+  </tr>
+  <tr>
+    <td>name</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>amount</td>
     <td></td>
   </tr>
 </table>
