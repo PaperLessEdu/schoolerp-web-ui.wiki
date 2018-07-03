@@ -115,7 +115,7 @@ Method: POST
   <tr>
     <td>exam_master_id</td>
     <td>Foreign key of exam_master table</td>
-  <tr>
+  </tr>
   <tr>
     <td>exam_timetable_id </td>
     <td>Foreign key of exam_timetable_id</td>
