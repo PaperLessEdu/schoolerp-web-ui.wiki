@@ -18,7 +18,7 @@ Table Name: fee_master
     <td>Foreign key of standard table</td>
   </tr>
   <tr>
-    <td>Total Fee</td>
+    <td>totalFee</td>
     <td></td>
   </tr>
 </table>
@@ -47,16 +47,44 @@ Table Name: fee_installments
     <td>Type can be Quarterly / One Time </td>
   </tr>
   <tr>
-    <td>Amount</td>
+    <td>amount</td>
     <td></td>
   </tr>
   <tr>
-    <td>Payable Date</td>
+    <td>payableDate</td>
     <td></td>
   </tr>
 </table>
 </body>
 </html>
 
-
 ## Fee Collection Details
+### Fee Collection
+Table Name: fee_collection
+
+<html>
+<body>
+<table>
+  <tr>
+    <th>Field</th>
+    <th>Description</th>
+  </tr>
+  <tr>
+    <td>fee_collection_id</td>
+    <td>Primary key</td>
+  </tr>
+  <tr>
+    <td>fee_installments_id</td>
+    <td>Foreign key of Fee Installments table</td>
+  </tr>
+  <tr>
+    <td>amount</td>
+    <td>Collected Amount</td>
+  </tr>
+  <tr>
+    <td>collectionDate</td>
+    <td></td>
+  </tr>
+</table>
+</body>
+</html>
