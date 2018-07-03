@@ -74,8 +74,12 @@ Table Name: fee_collection
     <td>Primary key</td>
   </tr>
   <tr>
+    <td>student_id</td>
+    <td>Foreign key of Student table</td>
+  </tr>
+  <tr>
     <td>fee_installments_id</td>
-    <td>Foreign key of Fee Installments table</td>
+    <td>Foreign key of Fee Installment table</td>
   </tr>
   <tr>
     <td>amount</td>
