@@ -85,6 +85,14 @@ Table Name: fee_collection
     <td>collectionDate</td>
     <td></td>
   </tr>
+  <tr>
+    <td>collectionType</td>
+    <td>Collection type can be Cash / Check / OnlinePayment</td>
+  </tr>
+  <tr>
+    <td>comment</td>
+    <td>In comment admin can mention check number, Bank Name, Online Payment Reference etc.</td>
+  </tr>
 </table>
 </body>
 </html>
