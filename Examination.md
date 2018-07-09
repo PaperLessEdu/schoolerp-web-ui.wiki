@@ -58,10 +58,6 @@ Method: POST
     <td>Foreign key of standard table</td>
   </tr>
   <tr>
-    <td>standardId</td>
-    <td>Foreign key of standard table</td>
-  </tr>
-  <tr>
     <td>examType</td>
     <td></td>
   </tr>
