@@ -24,6 +24,10 @@ Method: POST</br>
     <td></td>
   </tr>
   <tr>
+    <td>pincode</td>
+    <td></td>
+  </tr>
+  <tr>
     <td>phoneNo</td>
     <td></td>
   </tr>
@@ -34,6 +38,19 @@ Method: POST</br>
 </table>
 </body>
 </html>
+
+Request Payload
+
+
+
+
+{
+    "branchName": "Pune",
+    "address": "Pune",	
+    "pincode": "415109",	
+    "phoneNo": "8793448868",	
+    "emailId": "abc@gmail.com"
+}
 
 ***
 
@@ -62,6 +79,23 @@ Method: POST
     <td>websiteUrl</td>
     <td></td>
   </tr>
+  <tr>
+    <td>establishYear</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>directorName</td>
+    <td></td>
+  </tr>
 </table>
 </body>
 </html>
+
+Request Payload
+
+{
+	"schoolName": "Star English Medium School",
+	"websiteUrl": "www.star.org",
+	"establishYear": "2017-2018",
+	"directorName": "Sagar Atole"
+}
