@@ -31,44 +31,6 @@ Method: POST</br>
 </body>
 </html>
 
-{
-	"academicYearId": 1,
-	"standardId": 1,
-	"name": "Unit Test 1",
-	"examSchedule": {
-		"subjectId": 1,
-		"totalMarks": 100,
-		"distribution": [
-			{
-				"examType": "Theory",
-				"date": "",
-				"startTime": "",
-				"endTime": "",
-				"scoreType": "Marks",
-				"outOfMarks": 50,
-				"passingMarks": 35
-			},
-			{
-				"examType": "Oral",
-				"date": "",
-				"startTime": "",
-				"endTime": "",
-				"scoreType": "Grade",
-				"outOfMarks": 20,
-				"passingMarks": 8
-			},
-			{
-				"examType": "Practical",
-				"date": "",
-				"startTime": "",
-				"endTime": "",
-				"scoreType": "Marks",
-				"outOfMarks": 30,
-				"passingMarks": 12
-			}
-		]
-	}
-}
 ***
 
 2. Schedule Exam
@@ -122,6 +84,8 @@ Method: POST
 </table>
 </body>
 </html>
+
+{ "academicYearId": 1, "standardId": 1, "name": "Unit Test 1", "examSchedule": { "subjectId": 1, "totalMarks": 100, "distribution": [ { "examType": "Theory", "date": "", "startTime": "", "endTime": "", "scoreType": "Marks", "outOfMarks": 50, "passingMarks": 35 }, { "examType": "Oral", "date": "", "startTime": "", "endTime": "", "scoreType": "Grade", "outOfMarks": 20, "passingMarks": 8 }, { "examType": "Practical", "date": "", "startTime": "", "endTime": "", "scoreType": "Marks", "outOfMarks": 30, "passingMarks": 12 } ] } }
 
 ***
 
