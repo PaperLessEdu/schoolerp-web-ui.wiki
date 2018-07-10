@@ -59,7 +59,7 @@ Method: POST
     <td></td>
   </tr>
   <tr>
-    <td>website</td>
+    <td>websiteUrl</td>
     <td></td>
   </tr>
 </table>
