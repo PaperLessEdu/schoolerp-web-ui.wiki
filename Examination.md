@@ -131,7 +131,7 @@ Request Payload for first two API's
 }
 ***
 
-2. Exam Result
+3. Exam Result
 
 Table Name: **exam_result**
 
