@@ -42,6 +42,25 @@ Method: POST</br>
 </body>
 </html>
 
+**POST Request**:
+{
+  "name": "Homework"
+}
+
+**GET Response**:
+[{
+		"id": 1,
+		"name": "Homework"
+	},
+	{
+		"id": 2,
+		"name": "Hair Cutting"
+	}, {
+		"id": 3,
+		"name": "Nail Cutting"
+	}
+]
+
 ***
 
 Table Name: **daily_report**
@@ -64,7 +83,7 @@ Method: POST</br>
     <td>Id of the student</td>
   </tr>
   <tr>
-    <td>checlist_id</td>
+    <td>checklist_id</td>
     <td>Id of the checklist</td>
   </tr>
   <tr>
@@ -137,6 +156,17 @@ Method: POST</br>
 203: English Subject Id,
 
 11: Student Id
+
+**Daily Report POST Request**:
+{
+	"date": "2018-07-09",
+	"checklist_id": 1,
+	"subject_id": 201,
+	"standard_id": 11,
+	"division_id": 8,
+	"stundets_id": [101, 105],
+	"status": "Not Done"
+}
 </body>
 </html>
 
