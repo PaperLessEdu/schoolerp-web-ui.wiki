@@ -82,7 +82,7 @@ Method: POST
     <td></td>
   </tr>
   <tr>
-    <td>totalMarks</td>
+    <td>scoreType</td>
     <td></td>
   </tr>
 </table>
