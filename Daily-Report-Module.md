@@ -28,14 +28,18 @@ Method: POST</br>
   </tr>
   <tr>
     <td>1</td>
-    <td>Homework</td>
+    <td>Marathi</td>
   </tr>
   <tr>
     <td>2</td>
-    <td>Nail Cutting</td>
+    <td>English</td>
   </tr>
   <tr>
     <td>3</td>
+    <td>Nail Cutting</td>
+  </tr>
+  <tr>
+    <td>4</td>
     <td>Hair Cutting</td>
   </tr>
 </table>
@@ -50,13 +54,17 @@ Method: POST</br>
 **GET Response**:
 [{
 		"id": 1,
-		"name": "Homework"
+		"name": "Marathi"
+	},
+{
+		"id": 2,
+		"name": "English"
 	},
 	{
-		"id": 2,
+		"id": 3,
 		"name": "Hair Cutting"
 	}, {
-		"id": 3,
+		"id": 4,
 		"name": "Nail Cutting"
 	}
 ]
@@ -91,12 +99,12 @@ Method: POST</br>
     <td>Date on which this record is taken</td>
   </tr>
   <tr>
-    <td>subject_id</td>
-    <td>Id of the subject. (0 if this is other than homework.)</td>
+    <td>comment</td>
+    <td>text area</td>
   </tr>
   <tr>
     <td>status</td>
-    <td>Done / Not Done</td>
+    <td>Not Done</td>
   </tr>
 </table>
 
@@ -106,54 +114,44 @@ Method: POST</br>
     <th>student_id</th>
     <th>checklist_id</th>
     <th>date</th>
-    <th>subject_id</th>
     <th>status</th>
   </tr>
   <tr>
     <td>1</td>
     <td>11</td>
-    <td>2</td>
-    <td>2018-07-09</td>
-    <td>0</td>
-    <td>Done</td>
-  </tr>
-  <tr>
-    <td>2</td>
-    <td>11</td>
-    <td>3</td>
-    <td>2018-07-09</td>
-    <td>0</td>
-    <td>Done</td>
-  </tr>
-  <tr>
-    <td>3</td>
-    <td>11</td>
     <td>1</td>
     <td>2018-07-09</td>
-    <td>201</td>
+    <td>Not Done</td>
+  </tr>
+  <tr>
+    <td>2</td>
+    <td>11</td>
+    <td>2</td>
+    <td>2018-07-09</td>
     <td>Not Done</td>
   </tr>
   <tr>
     <td>3</td>
     <td>11</td>
-    <td>1</td>
+    <td>3</td>
     <td>2018-07-09</td>
-    <td>202</td>
-    <td>Done</td>
+    <td>Not Done</td>
+  </tr>
+  <tr>
+    <td>3</td>
+    <td>11</td>
+    <td>4</td>
+    <td>2018-07-09</td>
+    <td>Not Done</td>
   </tr>
   <tr>
     <td>4</td>
     <td>11</td>
     <td>1</td>
     <td>2018-07-09</td>
-    <td>203</td>
-    <td>Done</td>
+    <td>Not Done</td>
   </tr>
 </table>
-
-201: Marathi Subject Id,
-202: Maths Subject Id,
-203: English Subject Id,
 
 11: Student Id
 
@@ -161,7 +159,6 @@ Method: POST</br>
 {
 	"date": "2018-07-09",
 	"checklist_id": 1,
-	"subject_id": 201,
 	"standard_id": 11,
 	"division_id": 8,
 	"stundets_id": [101, 105],
