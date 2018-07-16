@@ -55,7 +55,7 @@ Method: POST
     <td>Foreign key of exam_master table</td>
   <tr>
     <td>subjectId</td>
-    <td>Foreign key of standard table</td>
+    <td>Foreign key of subject table</td>
   </tr>
   <tr>
     <td>examType</td>
