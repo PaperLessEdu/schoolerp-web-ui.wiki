@@ -18,6 +18,10 @@ Table Name: fee_master
     <td>Foreign key of standard table</td>
   </tr>
   <tr>
+    <td>gender</td>
+    <td>Male / Female</td>
+  </tr>
+  <tr>
     <td>totalFee</td>
     <td>Total fee for that Standard</td>
   </tr>
