@@ -49,7 +49,7 @@ Table Name: fee_installment
   </tr>
   <tr>
     <td>type</td>
-    <td>Type can be Quarterly / One Time </td>
+    <td>Type can be Installment / OneTime </td>
   </tr>
   <tr>
     <td>amount</td>
