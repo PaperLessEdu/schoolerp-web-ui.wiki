@@ -92,42 +92,43 @@ Method: POST
 Request Payload for first two API's
 
 {
-	"academicYearId": 1,
-	"standardId": 1,
-	"name": "Unit Test 1",
-	"examSchedule": {
-		"subjectId": 1,
-		"totalMarks": 100,
-		"distribution": [
-			{
-				"examType": "Theory",
-				"date": "",
-				"startTime": "",
-				"endTime": "",
-				"scoreType": "Marks",
-				"outOfMarks": 50,
-				"passingMarks": 35
-			},
-			{
-				"examType": "Oral",
-				"date": "",
-				"startTime": "",
-				"endTime": "",
-				"scoreType": "Grade",
-				"outOfMarks": null,
-				"passingMarks": null
-			},
-			{
-				"examType": "Practical",
-				"date": "",
-				"startTime": "",
-				"endTime": "",
-				"scoreType": "Marks",
-				"outOfMarks": 30,
-				"passingMarks": 12
-			}
-		]
-	}
+  "academicYearId": 1,
+  "standardId": 1,
+  "name": "Unit Test 1",
+  "examSchedule": [
+    {
+      "subjectId": 1,
+      "distribution": [
+        {
+          "examType": "Theory",
+          "date": "",
+          "startTime": "",
+          "endTime": "",
+          "scoreType": "Marks",
+          "outOfMarks": 50,
+          "passingMarks": 35
+        },
+        {
+          "examType": "Oral",
+          "date": "",
+          "startTime": "",
+          "endTime": "",
+          "scoreType": "Grade",
+          "outOfMarks": null,
+          "passingMarks": null
+        },
+        {
+          "examType": "Practical",
+          "date": "",
+          "startTime": "",
+          "endTime": "",
+          "scoreType": "Marks",
+          "outOfMarks": 30,
+          "passingMarks": 12
+        }
+      ]
+    }
+  ]
 }
 ***
 
