@@ -4,7 +4,10 @@ http://angular-material.fusetheme.com/apps/dashboards/analytics
 
 color: #039BE5
 
-
-
-Home screen: Attendance
-side menu same as web
+1.LOGO 
+a. splash screen: cloud script
+b. login screen: 
+* Login:
+* Home screen: Attendance
+* Side menu same as web
+* communications
