@@ -99,3 +99,24 @@ Request Payload
 	"establishYear": "2017-2018",
 	"directorName": "Sagar Atole"
 }
+
+
+***
+
+curl -X POST \
+  http://localhost:9090/schoolProfile \
+  -H 'Cache-Control: no-cache' \
+  -H 'Content-Type: application/json' \
+  -H 'Postman-Token: e5992733-3643-41f3-a378-3fd879d2a933' \
+  -d '{
+	"branch_name":"alandi2" ,
+	"address":"near alandi temple",
+	"pincode":"415311",
+	"phone_no":"9403546565",
+	"emailid":"alandimit@mit.com"}'
+
+
+get all school profile 
+http://localhost:9090/schoolProfile
+
+http://localhost:9090/schoolProfile/18
