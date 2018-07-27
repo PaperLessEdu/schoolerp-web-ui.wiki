@@ -132,6 +132,51 @@ Request Payload for first two API's
 }
 ***
 
+curl -X POST \
+  http://localhost:9090/examination \
+  -H 'Cache-Control: no-cache' \
+  -H 'Content-Type: application/json' \
+  -H 'Postman-Token: ad39afb6-60cc-4547-8e86-88f54bd7fa5b' \
+  -d '{
+	"academicYearId": 1,
+	"standardId": 1,
+	"name": "Unit Test 1",
+	"examSchedule": [{
+			"subjectId": 1,
+			"distribution": [{
+					"examType": "Theory",
+					"date": "2018-01-01",
+					"startTime": "2015-07-05T22:16:18Z",
+					"endTime": "2015-07-05T22:16:18Z",
+					"scoreType": "Marks",
+					"outOfMarks": 50,
+					"passingMarks": 35
+				}, {
+					"examType": "Oral",
+					"date": "2018-01-01",
+					"startTime": "2015-07-05T22:16:18Z",
+					"endTime": "2015-07-05T22:16:18Z",
+					"scoreType": "Grade",
+					"outOfMarks": null,
+					"passingMarks": null
+				}, {
+					"examType": "Practical",
+					"date": "2018-01-01",
+					"startTime": "2015-07-05T22:16:18Z",
+					"endTime": "2015-07-05T22:16:18Z",
+					"scoreType": "Marks",
+					"outOfMarks": 30,
+					"passingMarks": 12
+				}
+			]
+		}
+	]
+}
+'
+***
+
+
+
 3. Exam Result
 
 Table Name: **exam_result**
