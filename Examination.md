@@ -180,6 +180,88 @@ curl -X POST \
 GET api TEMP response
 
 [{"exammasterid":801,"academicyear":{"academicYearId":2,"name":"2018-2019","startDate":"2018-05-31T18:30:00.000+0000","endDate":"2019-05-30T18:30:00.000+0000","weekendType":"EverySunday","create_dt":"2018-07-02T15:33:23","last_update_dt":"2018-07-02T15:33:23","current":true},"standard":{"standard_id":3,"name":"11th","create_dt":"2018-07-02T15:33:40","last_update_dt":"2018-07-02T15:33:40"},"name":"Unit Test 5"}]
+
+Expected GET response
+
+http://dev.cloudscripts.co.in/schoolManagement/examination?academicYearId=1&standardId=1
+
+[
+  {
+    "name": "Unit Test 1",
+    "examSchedule": [
+      {
+        "subjectId": 313,
+        "distribution": [
+          {
+            "date": "2018-07-29T18:30:00.000Z",
+            "startTime": "14:00",
+            "endTime": "15:00",
+            "examType": "Theory",
+            "scoreType": "Marks",
+            "marksOutOf": 80,
+            "passingMarks": 35
+          },
+          {
+            "date": "2018-07-30T18:30:00.000Z",
+            "startTime": "13:00",
+            "endTime": "14:30",
+            "examType": "Oral",
+            "scoreType": "Marks",
+            "marksOutOf": 20,
+            "passingMarks": 7
+          }
+        ]
+      },
+      {
+        "subjectId": 314,
+        "distribution": [
+          {
+            "date": "2018-07-30T18:30:00.000Z",
+            "startTime": "16:00",
+            "endTime": "17:00",
+            "examType": "Theory",
+            "scoreType": "Grade",
+            "marksOutOf": null,
+            "passingMarks": null
+          }
+        ]
+      }
+    ]
+  },
+  {
+    "name": "Unit Test 2",
+    "examSchedule": [
+      {
+        "subjectId": 313,
+        "distribution": [
+          {
+            "date": "2018-07-29T18:30:00.000Z",
+            "startTime": "14:00",
+            "endTime": "15:00",
+            "examType": "Theory",
+            "scoreType": "Marks",
+            "marksOutOf": 80,
+            "passingMarks": 35
+          }
+        ]
+      },
+      {
+        "subjectId": 314,
+        "distribution": [
+          {
+            "date": "2018-07-30T18:30:00.000Z",
+            "startTime": "16:00",
+            "endTime": "17:00",
+            "examType": "Theory",
+            "scoreType": "Grade",
+            "marksOutOf": null,
+            "passingMarks": null
+          }
+        ]
+      }
+    ]
+  }
+]
 ***
 3. Exam Result
 
