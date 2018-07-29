@@ -176,7 +176,11 @@ curl -X POST \
 ***
 
 
+***
+GET api TEMP response
 
+[{"exammasterid":801,"academicyear":{"academicYearId":2,"name":"2018-2019","startDate":"2018-05-31T18:30:00.000+0000","endDate":"2019-05-30T18:30:00.000+0000","weekendType":"EverySunday","create_dt":"2018-07-02T15:33:23","last_update_dt":"2018-07-02T15:33:23","current":true},"standard":{"standard_id":3,"name":"11th","create_dt":"2018-07-02T15:33:40","last_update_dt":"2018-07-02T15:33:40"},"name":"Unit Test 5"}]
+***
 3. Exam Result
 
 Table Name: **exam_result**
