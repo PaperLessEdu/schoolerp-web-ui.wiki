@@ -173,7 +173,6 @@ curl -X POST \
 	]
 }
 '
-Prasad: examType is missing (Theory, Oral, Practical)
 ***
 
 
