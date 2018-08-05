@@ -281,10 +281,6 @@ Method: POST
     <td>Primary key</td>
   </tr>
   <tr>
-    <td>standardId</td>
-    <td>Foreign key of standard table</td>
-  </tr>
-  <tr>
     <td>exam_master_id</td>
     <td>Foreign key of exam_master table</td>
   </tr>
@@ -293,7 +289,31 @@ Method: POST
     <td>Foreign key of exam_timetable_id</td>
   </tr>
   <tr>
+    <td>academicyear_id </td>
+    <td>Foreign key of academic year table</td>
+  </tr>
+  <tr>
+    <td>standardId</td>
+    <td>Foreign key of standard table</td>
+  </tr>
+  <tr>
+    <td>subjectId</td>
+    <td>Foreign key of subject table</td>
+  </tr>
+  <tr>
+    <td>subjectType</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>scoreType</td>
+    <td></td>
+  </tr>
+  <tr>
     <td>score</td>
+    <td></td>
+  </tr>
+  <tr>
+    <td>grade</td>
     <td></td>
   </tr>
 </table>
