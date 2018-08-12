@@ -262,6 +262,162 @@ http://dev.cloudscripts.co.in/schoolManagement/examination?academicYearId=1&stan
     ]
   }
 ]
+
+
+get actual response
+
+[
+    {
+        "name": "Unit Test 5",
+        "examSchedule": [
+            {
+                "subjectId": 1,
+                "distribution": [
+                    {
+                        "date": "2017-12-31T18:30:00.000+0000",
+                        "startTime": "12:30 AM",
+                        "endTime": "1:30 PM",
+                        "examType": "Oral",
+                        "scoreType": "Grade",
+                        "marksOutOf": 0,
+                        "passingMarks": 0
+                    },
+                    {
+                        "date": "2017-12-31T18:30:00.000+0000",
+                        "startTime": "11:30 AM",
+                        "endTime": "12:30 pm",
+                        "examType": "Practical",
+                        "scoreType": "Marks",
+                        "marksOutOf": 30,
+                        "passingMarks": 12
+                    },
+                    {
+                        "date": "2017-12-31T18:30:00.000+0000",
+                        "startTime": "2015-07-05T22:16:18Z",
+                        "endTime": "2015-07-05T22:16:18Z",
+                        "examType": "Theory",
+                        "scoreType": "Marks",
+                        "marksOutOf": 50,
+                        "passingMarks": 35
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "Unit Test 2",
+        "examSchedule": [
+            {
+                "subjectId": 1,
+                "distribution": [
+                    {
+                        "date": "2017-12-31T18:30:00.000+0000",
+                        "startTime": "2015-07-05T22:16:18Z",
+                        "endTime": "2015-07-05T22:16:18Z",
+                        "examType": "Theory",
+                        "scoreType": "Marks",
+                        "marksOutOf": 50,
+                        "passingMarks": 35
+                    },
+                    {
+                        "date": "2017-12-31T18:30:00.000+0000",
+                        "startTime": "12:30 AM",
+                        "endTime": "1:30 PM",
+                        "examType": "Oral",
+                        "scoreType": "Grade",
+                        "marksOutOf": 0,
+                        "passingMarks": 0
+                    },
+                    {
+                        "date": "2017-12-31T18:30:00.000+0000",
+                        "startTime": "11:30 AM",
+                        "endTime": "12:30 pm",
+                        "examType": "Practical",
+                        "scoreType": "Marks",
+                        "marksOutOf": 30,
+                        "passingMarks": 12
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "Unit Test 2",
+        "examSchedule": [
+            {
+                "subjectId": 1,
+                "distribution": [
+                    {
+                        "date": "2018-01-01T00:00:00.000+0000",
+                        "startTime": "2015-07-05T22:16:18Z",
+                        "endTime": "2015-07-05T22:16:18Z",
+                        "examType": "Theory",
+                        "scoreType": "Marks",
+                        "marksOutOf": 50,
+                        "passingMarks": 35
+                    },
+                    {
+                        "date": "2018-01-01T00:00:00.000+0000",
+                        "startTime": "12:30 AM",
+                        "endTime": "1:30 PM",
+                        "examType": "Oral",
+                        "scoreType": "Grade",
+                        "marksOutOf": 0,
+                        "passingMarks": 0
+                    },
+                    {
+                        "date": "2018-01-01T00:00:00.000+0000",
+                        "startTime": "11:30 AM",
+                        "endTime": "12:30 pm",
+                        "examType": "Practical",
+                        "scoreType": "Marks",
+                        "marksOutOf": 30,
+                        "passingMarks": 12
+                    }
+                ]
+            }
+        ]
+    },
+    {
+        "name": "Unit Test 23",
+        "examSchedule": [
+            {
+                "subjectId": 1,
+                "distribution": [
+                    {
+                        "date": "2018-01-01T00:00:00.000+0000",
+                        "startTime": "2015-07-05T22:16:18Z",
+                        "endTime": "2015-07-05T22:16:18Z",
+                        "examType": "Theory",
+                        "scoreType": "Marks",
+                        "marksOutOf": 50,
+                        "passingMarks": 21
+                    },
+                    {
+                        "date": "2018-01-01T00:00:00.000+0000",
+                        "startTime": "12:30 AM",
+                        "endTime": "1:30 PM",
+                        "examType": "Oral",
+                        "scoreType": "Grade",
+                        "marksOutOf": 0,
+                        "passingMarks": 0
+                    },
+                    {
+                        "date": "2018-01-01T00:00:00.000+0000",
+                        "startTime": "11:30 AM",
+                        "endTime": "12:30 pm",
+                        "examType": "Practical",
+                        "scoreType": "Marks",
+                        "marksOutOf": 30,
+                        "passingMarks": 11
+                    }
+                ]
+            }
+        ]
+    }
+]
+
+
 ***
 3. Exam Result
 
