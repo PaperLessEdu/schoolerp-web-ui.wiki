@@ -289,8 +289,8 @@ Method: POST
     <td>Foreign key of exam_timetable_id</td>
   </tr>
   <tr>
-    <td>academicyear_id </td>
-    <td>Foreign key of academic year table</td>
+    <td>studentId </td>
+    <td>Foreign key of student table</td>
   </tr>
   <tr>
     <td>standardId</td>
@@ -301,15 +301,15 @@ Method: POST
     <td>Foreign key of subject table</td>
   </tr>
   <tr>
-    <td>subjectType</td>
-    <td></td>
+    <td>examType</td>
+    <td>Theory | Oral | Practical</td>
   </tr>
   <tr>
     <td>scoreType</td>
-    <td></td>
+    <td>Marks | Grade</td>
   </tr>
   <tr>
-    <td>score</td>
+    <td>marks</td>
     <td></td>
   </tr>
   <tr>
